@@ -17,7 +17,7 @@ const Team = () => {
       gradient: "bg-gradient-to-br from-teal-500 to-emerald-600"
     },
     {
-      name: "Pooja Saini",
+      name: "Rajeev Sharma",
       role: "Head of Engineering",
       desc: "Leads the development team and ensures code quality across all projects.",
       gradient: "bg-gradient-to-br from-purple-500 to-fuchsia-600"

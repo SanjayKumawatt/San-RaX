@@ -3,6 +3,8 @@ import { Link } from 'react-router-dom';
 import { Sun, Moon, Menu, X, ArrowRight } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
+import logo from "../assets/logo.png"
+
 // Logo
 const SanRaxLogo = () => (
   <svg
@@ -87,8 +89,8 @@ const Header = () => {
       <div className="container mx-auto px-4">
         <div className="flex h-20 items-center justify-between">
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-3">
-            <SanRaxLogo />
+          <Link to="/" className="flex items-center gap-2">
+            <img src={logo} className='h-10' alt="" />
             <div>
               <span className="text-xl font-bold text-gray-900 dark:text-white">
                 SanRax

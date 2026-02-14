@@ -38,16 +38,16 @@ const Contact = () => {
   };
 
   return (
-    <section id='contact' className="relative py-24 flex items-center justify-center overflow-hidden bg-gray-950">
+    <section id='contact' className="relative py-24 flex items-center justify-center overflow-hidden bg-gray-50 dark:bg-gray-950 transition-colors duration-300">
       
       {/* Background Ambience (Glowing Orbs) */}
-      <div className="absolute top-0 left-1/4 w-96 h-96 bg-teal-600/20 rounded-full blur-[100px] pointer-events-none" />
-      <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-emerald-600/10 rounded-full blur-[100px] pointer-events-none" />
+      <div className="absolute top-0 left-1/4 w-96 h-96 bg-teal-600/20 dark:bg-teal-600/10 rounded-full blur-[100px] pointer-events-none" />
+      <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-emerald-600/20 dark:bg-emerald-600/10 rounded-full blur-[100px] pointer-events-none" />
 
       <div className="container mx-auto px-4 relative z-10">
-        <div className="max-w-4xl mx-auto bg-white/5 backdrop-blur-xl border border-white/10 rounded-3xl overflow-hidden shadow-2xl flex flex-col md:flex-row">
+        <div className="max-w-4xl mx-auto bg-white dark:bg-white/5 backdrop-blur-xl border border-gray-200 dark:border-white/10 rounded-3xl overflow-hidden shadow-2xl flex flex-col md:flex-row">
           
-          {/* Left Side: Dark Info Panel */}
+          {/* Left Side: Dark Info Panel (Keep this dark always for contrast) */}
           <div className="md:w-2/5 bg-gradient-to-br from-teal-900 to-gray-900 p-10 text-white flex flex-col justify-between relative overflow-hidden">
             {/* Texture Overlay */}
             <div className="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')]"></div>
@@ -86,7 +86,7 @@ const Contact = () => {
           </div>
 
           {/* Right Side: Clean Form */}
-          <div className="md:w-3/5 p-10 bg-white dark:bg-gray-900">
+          <div className="md:w-3/5 p-10 bg-white dark:bg-transparent">
             <AnimatePresence mode="wait">
               {status === 'success' ? (
                 <motion.div 
@@ -96,11 +96,11 @@ const Contact = () => {
                   exit={{ opacity: 0 }}
                   className="h-full flex flex-col items-center justify-center text-center space-y-4"
                 >
-                  <div className="w-16 h-16 bg-green-100 text-green-600 rounded-full flex items-center justify-center mb-2">
+                  <div className="w-16 h-16 bg-green-100 dark:bg-green-900/30 text-green-600 dark:text-green-400 rounded-full flex items-center justify-center mb-2">
                     <Check size={32} strokeWidth={3} />
                   </div>
                   <h4 className="text-2xl font-bold text-gray-800 dark:text-white">Message Sent!</h4>
-                  <p className="text-gray-500 text-sm">We'll get back to you at sanraxsolutions@gmail.com soon.</p>
+                  <p className="text-gray-500 dark:text-gray-400 text-sm">We'll get back to you at sanraxsolutions@gmail.com soon.</p>
                 </motion.div>
               ) : (
                 <motion.form 
@@ -163,7 +163,7 @@ const Contact = () => {
                   <button 
                     type="submit" 
                     disabled={status === 'submitting'}
-                    className="w-full bg-gray-900 dark:bg-white text-white dark:text-gray-900 font-bold py-4 rounded-xl hover:bg-teal-600 dark:hover:bg-teal-400 hover:text-white transition-all duration-300 flex items-center justify-center gap-2 disabled:opacity-50"
+                    className="w-full bg-gray-900 dark:bg-white text-white dark:text-gray-900 font-bold py-4 rounded-xl hover:bg-teal-600 dark:hover:bg-teal-500 hover:text-white dark:hover:text-white transition-all duration-300 flex items-center justify-center gap-2 disabled:opacity-50"
                   >
                     {status === 'submitting' ? <Loader2 className="animate-spin" /> : <>Send Message <Send size={18} /></>}
                   </button>

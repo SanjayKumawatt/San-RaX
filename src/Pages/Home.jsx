@@ -6,6 +6,7 @@ import Solutions from '../Components/Solutions'
 import Services from '../Components/Services'
 import Team from '../Components/Team'
 import Contact from '../Components/Contact'
+import Reviews from '../Components/Reviews'
 
 const Home = () => {
   return (
@@ -15,8 +16,10 @@ const Home = () => {
         <TechStack/>
         <Solutions/>
         <Services/>
+        <Reviews/>
         <Team/>
         <Contact/>
+        
     </div>
   )
 }
